@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>West Coast Justice Roleplay</title>
+  <style>
+    /* === Base Styling === */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 3rem;
+    }
+
+    nav h1 {
+      color: #0078ff;
+      letter-spacing: 1px;
+      font-size: 1.4rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav ul li a:hover {
+      color: #0078ff;
+    }
+
+    section {
+      padding: 100px 10% 80px;
+      text-align: center;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1531934788013-39e79a7f0b9b?auto=format&fit=crop&w=1600&q=80') center/cover;
+      color: white;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 700px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 1.8rem;
+      margin-top: 1.5rem;
+      background-color: #0078ff;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #005ecc;
+    }
+
+    .about {
+      background: #ffffff;
+    }
+
+    .about h2, .join h2 {
+      color: #0078ff;
+      margin-bottom: 1rem;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+
+    .join {
+      background: #eef5ff;
+    }
+
+    .join .links {
+      margin-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    footer {
+      background: #fff;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+      border-top: 1px solid #eee;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+      }
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>West Coast Justice RP</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#join">Join Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Welcome to West Coast Justice Roleplay</h2>
+    <p>Experience immersive, realistic law enforcement roleplay on the West Coast — join our professional, community-driven FiveM server today.</p>
+    <a href="#join" class="btn">Join the Community</a>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About WCJRP</h2>
+    <p>West Coast Justice Roleplay (WCJRP) is a FiveM community focused on delivering authentic and enjoyable law enforcement, fire, EMS, and civilian experiences. 
+    We pride ourselves on professionalism, realism, and a welcoming environment for all roleplayers — from new recruits to seasoned veterans. 
+    Join today and become part of the story!</p>
+  </section>
+
+  <section id="join" class="join">
+    <h2>Join Us</h2>
+    <p>We’re always looking for dedicated members to join our departments and community. Whether you want to serve as law enforcement, help others as EMS, or enjoy creative civilian life — we have a place for you.</p>
+    <div class="links">
+      <a href="https://discord.gg/6ee62rhaPZ" target="_blank" class="btn">Join Our Discord</a>
+      <a href="#" class="btn">Apply Now</a> <!-- Replace # with your application link -->
+    </div>
+  </section>
+
+  <footer>
+    © 2025 West Coast Justice Roleplay — All Rights Reserved.
+  </footer>
+</body>
+</html>
